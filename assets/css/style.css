@@ -1552,6 +1552,18 @@ section .container {
   color: #fff;
 }
 
+/* Cards with more than one link (e.g. demo + live app) */
+.portfolio .project-links {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.portfolio .project-links .project-more {
+  margin-top: 0;
+}
+
 /* Project detail pages (shown in the lightbox) */
 .project-detail {
   position: relative;
